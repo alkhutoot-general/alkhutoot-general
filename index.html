@@ -3,90 +3,129 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>الخطوط العامة للمقاولات العامة | مقاول تشطيب ودهانات وعوازل في المنطقة الشرقية</title>
-  <meta name="description" content="الخطوط العامة للمقاولات العامة في المنطقة الشرقية (الدمام، الخبر، الظهران، القطيف): تنفيذ أعمال المقاولات العامة والتشطيب المتكامل، الدهانات الداخلية والخارجية، والعوازل المائية والحرارية." />
+  <title>الخطوط العامة للمقاولات العامة | مقاول ترميم وتشطيب ودهانات وعوازل في المنطقة الشرقية</title>
+  <meta name="description" content="الخطوط العامة للمقاولات العامة في المنطقة الشرقية (الدمام، الخبر، الظهران، القطيف): متخصصون في الترميم والتشطيب المتكامل، الدهانات الداخلية والخارجية والديكورات، والعوازل المائية والحرارية." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://alkhutoot-general.github.io/alkhutoot-general/" />
 
-  <!-- Open Graph لتحسين ظهور الرابط عند المشاركة في واتساب ومنصات التواصل -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="ar_SA" />
   <meta property="og:site_name" content="الخطوط العامة للمقاولات العامة" />
-  <meta property="og:title" content="الخطوط العامة للمقاولات العامة | المنطقة الشرقية" />
-  <meta property="og:description" content="تنفيذ أعمال المقاولات العامة والتشطيب والدهانات والعوازل بجودة عالية في المنطقة الشرقية." />
+  <meta property="og:title" content="الخطوط العامة للمقاولات العامة | ترميم • دهانات • عوازل" />
+  <meta property="og:description" content="تنفيذ أعمال الترميم والتشطيب والدهانات والعوازل المائية والحرارية بأعلى معايير الجودة في المنطقة الشرقية." />
   <meta property="og:url" content="https://alkhutoot-general.github.io/alkhutoot-general/" />
   <meta property="og:image" content="https://alkhutoot-general.github.io/alkhutoot-general/work1.jpg" />
 
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: Tahoma, Arial, sans-serif; }
     body { background: #f4f6f9; color: #1f2937; line-height: 1.75; }
-    header { background: #0f2942; color: #ffffff; padding: 30px 20px; text-align: center; }
-    .brand-logo { display: inline-flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 24px; border: 2px solid #d97706; border-radius: 14px; background: rgba(255,255,255,0.05); margin-bottom: 14px; }
-    .brand-mark { font-size: 13px; letter-spacing: 1px; color: #fbbf24; font-weight: bold; }
+
+    /* الشريط الإعلاني المتحرك */
+    .news-ticker {
+      background: #091b2c;
+      color: #fbbf24;
+      border-bottom: 1px solid rgba(217, 119, 6, 0.4);
+      overflow: hidden;
+      white-space: nowrap;
+      padding: 8px 0;
+      font-size: 13.5px;
+      font-weight: bold;
+    }
+    .ticker-track {
+      display: inline-block;
+      padding-right: 100%;
+      animation: tickerMove 26s linear infinite;
+    }
+    .news-ticker:hover .ticker-track { animation-play-state: paused; }
+    @keyframes tickerMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(100%); }
+    }
+    .ticker-sep { color: #94a3b8; margin: 0 14px; }
+
+    header { background: linear-gradient(135deg, #0f2942 0%, #163b5e 100%); color: #ffffff; padding: 32px 20px; text-align: center; }
+    .brand-logo { display: inline-flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 26px; border: 2px solid #d97706; border-radius: 14px; background: rgba(255,255,255,0.06); margin-bottom: 14px; }
+    .brand-mark { font-size: 13px; letter-spacing: 0.5px; color: #fbbf24; font-weight: bold; }
     header h1 { font-size: 26px; color: #ffffff; }
-    header p { color: #dbeafe; font-size: 16px; max-width: 740px; margin: 0 auto; }
-    .container { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+    header p { color: #dbeafe; font-size: 15.5px; max-width: 760px; margin: 0 auto 16px; }
+    .header-cta { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+
+    .container { max-width: 1040px; margin: 24px auto; padding: 0 16px; }
     .card { background: #ffffff; border-radius: 12px; padding: 22px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
     .card h2 { color: #0f2942; font-size: 20px; margin-bottom: 12px; border-right: 4px solid #d97706; padding-right: 10px; }
     .intro-note { color: #475569; font-size: 14px; margin-bottom: 14px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
     .box {
       background: #f8fafc;
       border: 1px solid #e2e8f0;
-      border-radius: 10px;
-      padding: 14px;
+      border-radius: 12px;
+      padding: 16px;
       cursor: pointer;
       transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
-      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
     .box:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 16px rgba(15, 41, 66, 0.1);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(15, 41, 66, 0.12);
       border-color: #d97706;
     }
-    .box h3 { color: #0f2942; font-size: 16px; margin-bottom: 6px; }
+    .box h3 { color: #0f2942; font-size: 17px; margin-bottom: 6px; }
     .box p { font-size: 14px; color: #334155; }
+    .service-bullets { margin: 10px 0; padding-right: 16px; font-size: 13.5px; color: #475569; }
+    .service-bullets li { margin-bottom: 4px; }
     .tap-hint {
       display: inline-block;
       margin-top: 10px;
-      font-size: 12.5px;
+      font-size: 13px;
       font-weight: bold;
       color: #b45309;
+      background: #fef3c7;
+      padding: 5px 10px;
+      border-radius: 6px;
+      align-self: flex-start;
     }
-    .gallery-img { width: 100%; height: 170px; object-fit: cover; border-radius: 8px; background: #e2e8f0; display: block; margin-bottom: 10px; }
+
+    .gallery-img { width: 100%; height: 185px; object-fit: cover; border-radius: 8px; background: #e2e8f0; display: block; margin-bottom: 12px; }
     .cities-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
     .city-tag { background: #eff6ff; color: #0f2942; border: 1px solid #bfdbfe; padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: bold; }
+
     .faq-list { display: grid; gap: 10px; }
     .faq-item { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px; }
     .faq-item h3 { color: #0f2942; font-size: 15px; margin-bottom: 6px; }
     .faq-item p { color: #334155; font-size: 14px; }
-    .phone-box { font-size: 20px; font-weight: bold; color: #0f2942; margin: 10px 0 14px; direction: ltr; text-align: right; }
+
+    .phone-box { font-size: 21px; font-weight: bold; color: #0f2942; margin: 10px 0 14px; direction: ltr; text-align: right; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
-    .btn { display: inline-block; color: #ffffff; text-decoration: none; padding: 12px 20px; border-radius: 8px; font-weight: bold; font-size: 15px; border: none; cursor: pointer; }
+    .btn { display: inline-block; color: #ffffff; text-decoration: none; padding: 11px 18px; border-radius: 8px; font-weight: bold; font-size: 14.5px; border: none; cursor: pointer; }
     .btn-whatsapp { background: #16a34a; }
     .btn-call { background: #0f2942; }
+    .btn-gold { background: #d97706; color: #ffffff; }
     footer { text-align: center; color: #64748b; font-size: 14px; padding: 24px 16px; }
 
-    /* نافذة القائمة التفصيلية لكل قسم */
+    /* نافذة التفاصيل ومعرض الصور المتعدد */
     .modal-backdrop {
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(15, 23, 42, 0.68);
+      background: rgba(15, 23, 42, 0.72);
       z-index: 999;
-      padding: 16px;
+      padding: 14px;
       overflow-y: auto;
-      align-items: center;
+      align-items: flex-start;
       justify-content: center;
     }
     .modal-backdrop.open { display: flex; }
     .modal-panel {
       background: #ffffff;
       width: 100%;
-      max-width: 640px;
+      max-width: 680px;
+      margin: 20px auto;
       border-radius: 14px;
       overflow: hidden;
-      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
       animation: fadeUp 0.2s ease;
     }
     @keyframes fadeUp {
@@ -102,7 +141,7 @@
       justify-content: space-between;
       gap: 12px;
     }
-    .modal-header h3 { font-size: 19px; color: #ffffff; }
+    .modal-header h3 { font-size: 19px; color: #ffffff; margin-top: 4px; }
     .modal-badge {
       background: rgba(251, 191, 36, 0.16);
       color: #fbbf24;
@@ -111,41 +150,62 @@
       padding: 3px 10px;
       border-radius: 999px;
       font-weight: bold;
-      white-space: nowrap;
+      display: inline-block;
     }
     .modal-close {
       background: rgba(255,255,255,0.14);
       color: #ffffff;
       border: none;
-      width: 34px;
-      height: 34px;
+      width: 36px;
+      height: 36px;
       border-radius: 8px;
-      font-size: 20px;
+      font-size: 22px;
       line-height: 1;
       cursor: pointer;
     }
     .modal-body { padding: 20px; }
     .modal-hero-img {
       width: 100%;
-      height: 220px;
+      height: 240px;
       object-fit: cover;
       border-radius: 10px;
-      margin-bottom: 14px;
+      margin-bottom: 10px;
       background: #e2e8f0;
       display: block;
+    }
+    .modal-thumbs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+    .modal-thumb {
+      width: 74px;
+      height: 54px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      opacity: 0.75;
+      transition: 0.15s;
+    }
+    .modal-thumb.active, .modal-thumb:hover {
+      border-color: #d97706;
+      opacity: 1;
     }
     .modal-desc { color: #334155; font-size: 15px; margin-bottom: 14px; }
     .modal-section-title {
       color: #0f2942;
       font-size: 15px;
       font-weight: bold;
-      margin-bottom: 8px;
+      margin: 12px 0 8px;
       border-right: 3px solid #d97706;
       padding-right: 8px;
     }
     .modal-list {
       list-style: none;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       display: grid;
       gap: 8px;
     }
@@ -167,12 +227,11 @@
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
-      padding-top: 8px;
+      padding-top: 12px;
       border-top: 1px solid #e2e8f0;
     }
   </style>
 
-  <!-- البيانات المنظمة للمؤسسة والخدمات لمحركات البحث والذكاء الاصطناعي -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -187,7 +246,7 @@
           "https://alkhutoot-general.github.io/alkhutoot-general/work2.jpg",
           "https://alkhutoot-general.github.io/alkhutoot-general/work3.jpg"
         ],
-        "description": "مؤسسة متخصصة في تنفيذ مشاريع المقاولات العامة وأعمال التشطيب والدهانات الداخلية والخارجية والعوازل المائية والحرارية في المنطقة الشرقية بالمملكة العربية السعودية.",
+        "description": "مؤسسة متخصصة في تنفيذ مشاريع المقاولات العامة وأعمال الترميم والتشطيب المتكامل والدهانات الداخلية والخارجية والعوازل المائية والحرارية في المنطقة الشرقية.",
         "telephone": "+966535826088",
         "address": {
           "@type": "PostalAddress",
@@ -211,8 +270,8 @@
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "المقاولات العامة والتشطيب",
-                "description": "تنفيذ أعمال البناء والترميم والتشطيبات المتكاملة للواجهات والمساحات الداخلية."
+                "name": "أعمال الترميم والمقاولات والتشطيب",
+                "description": "ترميم المباني والفلل وتجديد الواجهات وتنفيذ التشطيبات الداخلية والخارجية المتكاملة."
               }
             },
             {
@@ -220,7 +279,7 @@
               "itemOffered": {
                 "@type": "Service",
                 "name": "الدهانات والديكورات",
-                "description": "دهانات داخلية وخارجية وتشطيبات لونية حديثة تتحمل الظروف المناخية في المنطقة الشرقية."
+                "description": "دهانات داخلية وخارجية وتشطيبات لونية حديثة ومعالجة الأسطح بمواد مقاومة لأجواء المنطقة الشرقية."
               }
             },
             {
@@ -228,7 +287,7 @@
               "itemOffered": {
                 "@type": "Service",
                 "name": "العوازل المائية والحرارية",
-                "description": "عزل مائي وحراري لحماية الأسطح والمنشآت من الرطوبة وتسربات المياه والحرارة."
+                "description": "عزل مائي وحراري للأسطح والخزانات والمناطق المعرضة للرطوبة والحرارة."
               }
             }
           ]
@@ -243,7 +302,7 @@
             "name": "ما الخدمات التي تقدمها الخطوط العامة للمقاولات العامة؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "تقدم مؤسسة الخطوط العامة للمقاولات العامة أعمال المقاولات العامة والتشطيب المتكامل، الدهانات الداخلية والخارجية والديكورات، بالإضافة إلى العوازل المائية والحرارية للأسطح والمنشآت."
+              "text": "تقدم مؤسسة الخطوط العامة للمقاولات العامة أعمال الترميم والتشطيب المتكامل، الدهانات الداخلية والخارجية والديكورات، بالإضافة إلى العوازل المائية والحرارية للأسطح والمنشآت."
             }
           },
           {
@@ -251,12 +310,12 @@
             "name": "ما المدن التي تغطيها المؤسسة في المنطقة الشرقية؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "ننفذ أعمال المقاولات والتشطيب والدهانات والعوازل في مدن المنطقة الشرقية وتشمل الدمام والخبر والظهران والقطيف والمناطق المجاورة."
+              "text": "ننفذ أعمال الترميم والتشطيب والدهانات والعوازل في مدن المنطقة الشرقية وتشمل الدمام والخبر والظهران والقطيف والجبيل والأحساء."
             }
           },
           {
             "@type": "Question",
-            "name": "كيف يمكن طلب معاينة أو الاستفسار عن مشروع مقاولات أو تشطيب؟",
+            "name": "كيف يمكن طلب معاينة أو الاستفسار عن مشروع ترميم أو دهانات أو عوازل؟",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "يمكن التواصل مباشرة عبر الاتصال أو الواتساب على الرقم 0535826088 لتنسيق المعاينة الميدانية ومناقشة تفاصيل العمل المطلوب."
@@ -269,70 +328,118 @@
   </script>
 </head>
 <body>
+  <!-- شريط إعلاني متحرك -->
+  <div class="news-ticker" aria-label="شريط الخدمات والتغطية">
+    <div class="ticker-track">
+      الخطوط العامة للمقاولات العامة — تنفيذ أعمال الترميم والتشطيب المتكامل
+      <span class="ticker-sep">✦</span>
+      دهانات داخلية وخارجية وتشطيبات حديثة تتحمل أجواء المنطقة الشرقية
+      <span class="ticker-sep">✦</span>
+      عوازل مائية وحرارية لحماية الأسطح من التسربات والرطوبة
+      <span class="ticker-sep">✦</span>
+      نخدم الدمام • الخبر • الظهران • القطيف • الجبيل • الأحساء — للتواصل والمعاينة: 0535826088
+    </div>
+  </div>
+
   <header>
     <div class="brand-logo">
-      <span class="brand-mark">مقاولات • دهانات • عوازل</span>
+      <span class="brand-mark">ترميم وتشطيب • دهانات • عوازل</span>
       <h1>الخطوط العامة للمقاولات العامة</h1>
     </div>
-    <p>تنفيذ أعمال المقاولات العامة والتشطيب والدهانات والعوازل بجودة عالية في المنطقة الشرقية</p>
+    <p>حلول متكاملة في الترميم والمقاولات العامة والدهانات والعوازل المائية والحرارية بأعلى معايير الدقة في المنطقة الشرقية</p>
+    <div class="header-cta">
+      <a class="btn btn-whatsapp" href="https://wa.me/966535826088" target="_blank" rel="noopener">طلب معاينة عبر واتساب</a>
+      <a class="btn btn-gold" href="tel:0535826088">اتصال مباشر: 0535826088</a>
+    </div>
   </header>
 
   <main class="container">
     <section class="card" aria-labelledby="about-heading">
-      <h2 id="about-heading">من نحن ونطاق التغطية</h2>
-      <p><strong>الخطوط العامة للمقاولات العامة</strong> مؤسسة متخصصة في تنفيذ مشاريع المقاولات العامة وأعمال التشطيب والترميم والدهانات الداخلية والخارجية والعوازل المائية والحرارية وفق معايير الجودة والالتزام والمتابعة الدقيقة في المنطقة الشرقية.</p>
+      <h2 id="about-heading">من نحن ونطاق التغطية في المنطقة الشرقية</h2>
+      <p><strong>الخطوط العامة للمقاولات العامة</strong> مؤسسة متخصصة في تنفيذ مشاريع الترميم والتشطيب المتكامل والدهانات الداخلية والخارجية والعوازل المائية والحرارية للمنازل والفلل والمباني التجارية، مع إشراف ميداني دقيق والتزام تام بالمواعيد وجودة المواد.</p>
       <div class="cities-tags" aria-label="المدن المخدومة">
         <span class="city-tag">الدمام</span>
         <span class="city-tag">الخبر</span>
         <span class="city-tag">الظهران</span>
         <span class="city-tag">القطيف</span>
-        <span class="city-tag">المنطقة الشرقية</span>
+        <span class="city-tag">الجبيل</span>
+        <span class="city-tag">الأحساء</span>
       </div>
     </section>
 
     <section class="card" aria-labelledby="services-heading">
-      <h2 id="services-heading">خدماتنا الأساسية</h2>
-      <p class="intro-note">اضغط على أي خدمة لفتح تفاصيلها الكاملة، ونطاق التنفيذ، والنماذج المرتبطة بها.</p>
+      <h2 id="services-heading">خدماتنا الرئيسية الثلاث</h2>
+      <p class="intro-note">اختر أي مجال لاستعراض معرض الصور الكامل، خطوات التنفيذ، وتفاصيل المواد والحلول المقدمة:</p>
       <div class="grid">
         <article class="box" onclick="openServiceModal('finishing')">
-          <h3>المقاولات والتشطيب</h3>
-          <p>تنفيذ أعمال البناء والترميم والتشطيبات المتكاملة بجودة عالية ومتابعة دقيقة.</p>
-          <span class="tap-hint">عرض تفاصيل التشطيب والنماذج ←</span>
+          <div>
+            <h3>1. الترميم والمقاولات والتشطيب</h3>
+            <p>تجديد المباني والواجهات وتنفيذ التشطيبات الداخلية والخارجية المتكاملة.</p>
+            <ul class="service-bullets">
+              <li>ترميم الفلل والمنازل وتعديل المساحات</li>
+              <li>تشطيب واجهات ومداخل ومجالس</li>
+              <li>أعمال اللياسة والجبس والأرضيات</li>
+            </ul>
+          </div>
+          <span class="tap-hint">استعراض صور وتفاصيل الترميم ←</span>
         </article>
+
         <article class="box" onclick="openServiceModal('painting')">
-          <h3>الدهانات والديكورات</h3>
-          <p>دهانات داخلية وخارجية وتشطيبات حديثة تتحمل أجواء المنطقة الشرقية.</p>
-          <span class="tap-hint">عرض أعمال الدهانات والتفاصيل ←</span>
+          <div>
+            <h3>2. الدهانات والديكورات</h3>
+            <p>دهانات داخلية وخارجية وتشطيبات حديثة مصممة لتحمل الرطوبة والحرارة.</p>
+            <ul class="service-bullets">
+              <li>دهانات واجهات خارجية مقاومة للعوامل الجوية</li>
+              <li>دهانات داخلية ناعمة وعصرية للمجالس والغرف</li>
+              <li>معالجة وتأسيس الجدران قبل الطلاء</li>
+            </ul>
+          </div>
+          <span class="tap-hint">استعراض صور وتفاصيل الدهانات ←</span>
         </article>
+
         <article class="box" onclick="openServiceModal('insulation')">
-          <h3>العوازل المائية والحرارية</h3>
-          <p>عزل مائي وحراري لحماية الأسطح والمنشآت ورفع كفاءة الحماية.</p>
-          <span class="tap-hint">عرض تفاصيل العوازل والحماية ←</span>
+          <div>
+            <h3>3. العوازل المائية والحرارية</h3>
+            <p>حماية شاملة للأسطح والخزانات من تسربات المياه والرطوبة وارتفاع الحرارة.</p>
+            <ul class="service-bullets">
+              <li>عزل مائي للأسطح لمنع تسرب مياه الأمطار</li>
+              <li>عزل حراري لتقليل انتقال الحرارة للمبنى</li>
+              <li>معالجة الفواصل والشقوق قبل تطبيق العزل</li>
+            </ul>
+          </div>
+          <span class="tap-hint">استعراض صور وتفاصيل العوازل ←</span>
         </article>
       </div>
-    </section>
-
-    <section class="card" aria-labelledby="gallery-heading">
-      <h2 id="gallery-heading">معرض الأعمال والتصاميم</h2>
-      <p class="intro-note">اضغط على أي بطاقة لاستعراض شرح مفصل للنموذج وطلب معاينة أو استفسار مباشر.</p>
+  </section>
+            <section class="card" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">معرض الأعمال والتصاميم المنفذة</h2>
+      <p class="intro-note">اضغط على أي بطاقة لفتح المعرض المصور الموسّع والشرح التفصيلي لكل صنف:</p>
       <div class="grid">
         <article class="box" onclick="openServiceModal('finishing')">
-          <img class="gallery-img" src="work1.jpg" alt="أعمال المقاولات والتشطيب للخطوط العامة في المنطقة الشرقية" />
-          <h3>أعمال المقاولات والتشطيب</h3>
-          <p>نماذج من أعمال البناء والترميم والتجهيزات المنفذة.</p>
-          <span class="tap-hint">فتح قائمة التشطيب ←</span>
+          <div>
+            <img class="gallery-img" src="work1.jpg" alt="أعمال الترميم والتشطيب للخطوط العامة في المنطقة الشرقية" />
+            <h3>أعمال الترميم والتشطيب</h3>
+            <p>نماذج من أعمال تجديد الواجهات والترميم والتجهيزات المتكاملة.</p>
+          </div>
+          <span class="tap-hint">فتح معرض الترميم والتشطيب ←</span>
         </article>
+
         <article class="box" onclick="openServiceModal('painting')">
-          <img class="gallery-img" src="work2.jpg" alt="أعمال الدهانات والديكورات للخطوط العامة في المنطقة الشرقية" />
-          <h3>الدهانات والديكورات</h3>
-          <p>تشطيبات لونية متقنة للواجهات والغرف والمجالس.</p>
-          <span class="tap-hint">فتح قائمة الدهانات ←</span>
+          <div>
+            <img class="gallery-img" src="work2.jpg" alt="أعمال الدهانات والديكورات للخطوط العامة في المنطقة الشرقية" />
+            <h3>الدهانات والديكورات</h3>
+            <p>تشطيبات لونية متقنة للواجهات الخارجية والغرف والمجالس.</p>
+          </div>
+          <span class="tap-hint">فتح معرض الدهانات والديكورات ←</span>
         </article>
+
         <article class="box" onclick="openServiceModal('insulation')">
-          <img class="gallery-img" src="work3.jpg" alt="أعمال العوازل المائية والحرارية للخطوط العامة في المنطقة الشرقية" />
-          <h3>العوازل المائية والحرارية</h3>
-          <p>طبقات عزل وحماية للأسطح والمناطق المعرضة للرطوبة والحرارة.</p>
-          <span class="tap-hint">فتح قائمة العوازل ←</span>
+          <div>
+            <img class="gallery-img" src="work3.jpg" alt="أعمال العوازل المائية والحرارية للخطوط العامة في المنطقة الشرقية" />
+            <h3>العوازل المائية والحرارية</h3>
+            <p>طبقات عزل وحماية للأسطح والمناطق المعرضة للرطوبة والحرارة.</p>
+          </div>
+          <span class="tap-hint">فتح معرض العوازل والحماية ←</span>
         </article>
       </div>
     </section>
@@ -342,21 +449,21 @@
       <div class="faq-list">
         <div class="faq-item">
           <h3>ما الخدمات التي تقدمها الخطوط العامة للمقاولات العامة؟</h3>
-          <p>ننفذ أعمال المقاولات العامة والتشطيب المتكامل، وأعمال الدهانات الداخلية والخارجية والديكورات، بالإضافة إلى العوازل المائية والحرارية للأسطح والمنشآت.</p>
+          <p>ننفذ أعمال الترميم والمقاولات العامة والتشطيب المتكامل، وأعمال الدهانات الداخلية والخارجية والديكورات، بالإضافة إلى العوازل المائية والحرارية للأسطح والمنشآت.</p>
         </div>
         <div class="faq-item">
           <h3>ما المدن التي تغطيها المؤسسة في المنطقة الشرقية؟</h3>
-          <p>نخدم مشاريع المقاولات والتشطيب والدهانات والعوازل في مدن المنطقة الشرقية وتشمل الدمام والخبر والظهران والقطيف والمناطق المجاورة.</p>
+          <p>نخدم مشاريع الترميم والتشطيب والدهانات والعوازل في مدن المنطقة الشرقية وتشمل الدمام والخبر والظهران والقطيف والجبيل والأحساء.</p>
         </div>
         <div class="faq-item">
-          <h3>كيف يمكن طلب معاينة أو الاستفسار عن مشروع مقاولات أو تشطيب؟</h3>
+          <h3>كيف يمكن طلب معاينة أو الاستفسار عن مشروع؟</h3>
           <p>يمكن التواصل مباشرة عبر الاتصال أو الواتساب على الرقم 0535826088 لتنسيق المعاينة الميدانية ومناقشة تفاصيل العمل المطلوب.</p>
         </div>
       </div>
     </section>
 
     <section class="card" aria-labelledby="contact-heading">
-      <h2 id="contact-heading">التواصل وطلب المعاينة</h2>
+      <h2 id="contact-heading">التواصل وطلب المعاينة الميدانية</h2>
       <p>تواصل معنا مباشرة لطلب المعاينة أو الاستفسار عن الخدمات في المنطقة الشرقية:</p>
       <div class="phone-box">0535826088</div>
       <div class="actions">
@@ -366,7 +473,7 @@
     </section>
   </main>
 
-  <!-- نافذة القائمة التفصيلية لكل قسم -->
+  <!-- نافذة المعرض المصور والتفاصيل الشاملة -->
   <div class="modal-backdrop" id="serviceModal" onclick="backdropClose(event)">
     <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <div class="modal-header">
@@ -378,9 +485,15 @@
       </div>
       <div class="modal-body">
         <img class="modal-hero-img" id="modalImg" src="work1.jpg" alt="" />
+        <div class="modal-thumbs" id="modalThumbs"></div>
         <p class="modal-desc" id="modalDesc"></p>
-        <div class="modal-section-title" id="modalListTitle">أبرز ما نقدمه في هذا القسم</div>
+
+        <div class="modal-section-title" id="modalListTitle">أبرز ما نقدمه في هذا المجال</div>
         <ul class="modal-list" id="modalList"></ul>
+
+        <div class="modal-section-title" id="modalStepsTitle">مراحل العمل وجودة التنفيذ</div>
+        <ul class="modal-list" id="modalSteps"></ul>
+
         <div class="modal-actions">
           <a class="btn btn-whatsapp" id="modalWhatsappBtn" href="https://wa.me/966535826088" target="_blank" rel="noopener">طلب معاينة عبر واتساب</a>
           <a class="btn btn-call" href="tel:0535826088">اتصال مباشر</a>
@@ -396,63 +509,99 @@
   <script>
     const servicesData = {
       finishing: {
-        badge: "تشطيب ومقاولات • المنطقة الشرقية",
-        title: "أعمال المقاولات والتشطيب",
-        img: "work1.jpg",
-        alt: "نموذج أعمال المقاولات والتشطيب للخطوط العامة في المنطقة الشرقية",
-        desc: "ننفذ أعمال المقاولات العامة والتشطيب المتكاملة للمنازل والفلل والمباني التجارية بعناية فائقة في التفاصيل، بدءاً من تهيئة المساحات وتعديلاتها وحتى اللمسات النهائية الجاهزة للسكن أو التشغيل.",
-        listTitle: "ماذا يشمل التشطيب والمقاولات؟",
+        badge: "ترميم وتشطيب • المنطقة الشرقية",
+        title: "أعمال الترميم والمقاولات والتشطيب",
+        images: ["work1.jpg", "work1_2.jpg", "work1_3.jpg"],
+        alt: "أعمال الترميم والتشطيب للخطوط العامة في المنطقة الشرقية",
+        desc: "ننفذ مشاريع الترميم الشامل والتشطيب المتكامل للمنازل والفلل والمباني التجارية بعناية فائقة في التفاصيل، بدءاً من معالجة وإعادة تأهيل العناصر الإنشائية والواجهات وحتى تسليم التشطيبات النهائية الجاهزة.",
+        listTitle: "ماذا يشمل قسم الترميم والتشطيب؟",
         items: [
-          "تشطيب متكامل للواجهات والمداخل والمساحات الداخلية بلمسات متناسقة.",
-          "أعمال الترميم والتجديد وتطوير المباني القائمة دون إخلال بجودة الهيكل.",
-          "تجهيز وتنسيق المساحات والجدران والأسقف وفق مخطط واضح ومواعيد مدروسة.",
-          "متابعة ميدانية مستمرة لضمان دقة التنفيذ وثبات التشطيب على المدى الطويل."
+          "ترميم وتجديد الفلل والمباني القائمة ومعالجة التشققات والواجهات القديمة.",
+          "تشطيب متكامل للمداخل والمجالس والصالات والأسقف الجبسية بلمسات عصرية.",
+          "أعمال اللياسة والتركيبات وتعديل وتوزيع المساحات الداخلية وفق مخطط واضح.",
+          "إشراف ميداني مستمر يضمن جودة الخامات ودقة التنفيذ والتسليم في الموعد."
         ],
-        waText: "السلام عليكم، أرغب في الاستفسار وطلب معاينة بخصوص أعمال المقاولات والتشطيب في المنطقة الشرقية."
+        stepsTitle: "خطوات تنفيذ الترميم لدينا:",
+        steps: [
+          "معاينة ميدانية للموقع وتقييم حالة المبنى وتحديد نطاق الأعمال بدقة.",
+          "تجهيز الموقع ومعالجة الأساسات والأسطح قبل بدء مراحل التشطيب.",
+          "تنفيذ التشطيبات النهائية وفحص الجودة الشاملة قبل التسليم."
+        ],
+        waText: "السلام عليكم، أرغب في الاستفسار وطلب معاينة بخصوص أعمال الترميم والتشطيب في المنطقة الشرقية."
       },
       painting: {
         badge: "دهانات وتشطيبات لونية • المنطقة الشرقية",
         title: "الدهانات والديكورات",
-        img: "work2.jpg",
-        alt: "نموذج أعمال الدهانات والتشطيبات للخطوط العامة في المنطقة الشرقية",
-        desc: "نقدم حلول دهانات وتشطيبات لونية متقنة للواجهات الخارجية والغرف والمجالس والممرات، مع مراعاة تناسق الألوان مع الإضاءة والأثاث وتحمّل الظروف المناخية في المنطقة الشرقية.",
+        images: ["work2.jpg", "work2_2.jpg", "work2_3.jpg"],
+        alt: "أعمال الدهانات والديكورات للخطوط العامة في المنطقة الشرقية",
+        desc: "نقدم حلول دهانات داخلية وخارجية وتشطيبات ديكورية متقنة للواجهات والغرف والمجالس، مع اختيار أنظمة طلاء عالية التحمل تقاوم الرطوبة وأشعة الشمس في المنطقة الشرقية.",
         listTitle: "أبرز أعمال الدهانات والديكورات:",
         items: [
-          "دهانات خارجية للواجهات مصممة لمقاومة الشمس والرطوبة والعوامل الجوية.",
-          "دهانات داخلية ناعمة وعملية سهلة التنظيف للصالات والغرف والمجالس.",
-          "معالجة وتأسيس الأسطح قبل الطلاء لضمان استواء الملمس ومنع التقشر.",
-          "تنسيق درجات الألوان والتشطيبات بما يضفي مظهراً أنيقاً ومريحاً للعين."
+          "دهانات خارجية للواجهات والأسوار مصممة لمقاومة الحرارة والرطوبة والغبار.",
+          "دهانات داخلية ناعمة وعملية قابلة للتنظيف للمجالس والصالات وغرف المعيشة.",
+          "تأسيس ومعالجة الجدران بالمعجون والصنفرة الدقيقة لمنع التقشر وضمان الاستواء.",
+          "تنسيق الألوان واللمسات الديكورية بما يتناغم مع الإضاءة ومساحة المكان."
+        ],
+        stepsTitle: "مراحل تنفيذ الدهانات:",
+        steps: [
+          "فحص الجدران ومعالجة الرطوبة والشقوق وإزالة الدهانات المتقشرة.",
+          "تطبيق طبقات الأساس (البرايمر) والمعجون للوصول لسطح أملس متماسك.",
+          "تطبيق طبقات الدهان النهائية بتوزيع متساوٍ وتشطيب نظيف."
         ],
         waText: "السلام عليكم، أرغب في الاستفسار وطلب معاينة بخصوص أعمال الدهانات والديكورات في المنطقة الشرقية."
       },
       insulation: {
         badge: "حماية وعزل • المنطقة الشرقية",
         title: "العوازل المائية والحرارية",
-        img: "work3.jpg",
-        alt: "نموذج أعمال العوازل والحماية للخطوط العامة في المنطقة الشرقية",
-        desc: "نوفر حلول عزل متخصصة تساعد على حماية الأسطح والمنشآت من تسربات المياه والرطوبة وارتفاع درجات الحرارة، مما يحافظ على سلامة البناء ويحسّن راحة المكان.",
+        images: ["work3.jpg", "work3_2.jpg", "work3_3.jpg"],
+        alt: "أعمال العوازل المائية والحرارية للخطوط العامة في المنطقة الشرقية",
+        desc: "نوفر حلول عزل مائي وحراري متخصصة لحماية الأسطح والخزانات والمناطق المعرضة للرطوبة وتسربات مياه الأمطار، مع تقليل انتقال الحرارة إلى داخل المبنى.",
         listTitle: "مجالات العزل والحماية:",
         items: [
-          "عزل مائي للأسطح والمناطق المعرضة للأمطار والرطوبة للحد من التسربات.",
-          "عزل حراري يساعد في تخفيف انتقال الحرارة إلى داخل المبنى وتحسين كفاءته.",
-          "معالجة وتجهيز الأسطح جيداً قبل تطبيق طبقات العزل لضمان التماسك والمتانة.",
-          "حلول وقائية وصيانة مناسبة للبيوت والمرافق في المنطقة الشرقية."
+          "عزل مائي للأسطح والملاحق لمنع تسرب مياه الأمطار والرطوبة.",
+          "عزل حراري يساهم في خفض حرارة السطح وتحسين كفاءة التكييف داخل المبنى.",
+          "معالجة الفواصل والزوايا ونقاط الالتقاء حول المكيفات والأنابيب بإحكام.",
+          "أنظمة عزل وقائية وصيانة دورية تناسب مناخ المنطقة الشرقية."
         ],
-        waText: "السلام عليكم، أرغب في الاستفسار وطلب معاينة بخصوص أعمال العوازل في المنطقة الشرقية."
+        stepsTitle: "مراحل تنفيذ العزل:",
+        steps: [
+          "تنظيف السطح بالكامل ومعالجة الشقوق والتعشيش وتجهيز الميول.",
+          "تطبيق طبقة التأسيس ثم طبقات العزل المائي والحراري المعتمدة.",
+          "فحص إحكام العزل والتأكد من تغطية جميع الزوايا والفواصل."
+        ],
+        waText: "السلام عليكم، أرغب في الاستفسار وطلب معاينة بخصوص أعمال العوازل المائية والحرارية في المنطقة الشرقية."
       }
     };
 
-        function openServiceModal(key) {
+    function openServiceModal(key) {
       const data = servicesData[key];
       if (!data) return;
 
       document.getElementById("modalBadge").textContent = data.badge;
       document.getElementById("modalTitle").textContent = data.title;
-      const imgEl = document.getElementById("modalImg");
-      imgEl.src = data.img;
-      imgEl.alt = data.alt;
       document.getElementById("modalDesc").textContent = data.desc;
       document.getElementById("modalListTitle").textContent = data.listTitle;
+      document.getElementById("modalStepsTitle").textContent = data.stepsTitle;
+
+      const heroImg = document.getElementById("modalImg");
+      heroImg.src = data.images[0];
+      heroImg.alt = data.alt;
+
+      const thumbsEl = document.getElementById("modalThumbs");
+      thumbsEl.innerHTML = "";
+      data.images.forEach((src, index) => {
+        const thumb = document.createElement("img");
+        thumb.src = src;
+        thumb.alt = data.alt;
+        thumb.className = "modal-thumb" + (index === 0 ? " active" : "");
+        thumb.onerror = function() { this.style.display = "none"; };
+        thumb.onclick = function() {
+          heroImg.src = src;
+          document.querySelectorAll(".modal-thumb").forEach(t => t.classList.remove("active"));
+          thumb.classList.add("active");
+        };
+        thumbsEl.appendChild(thumb);
+      });
 
       const listEl = document.getElementById("modalList");
       listEl.innerHTML = "";
@@ -460,6 +609,14 @@
         const li = document.createElement("li");
         li.textContent = item;
         listEl.appendChild(li);
+      });
+
+      const stepsEl = document.getElementById("modalSteps");
+      stepsEl.innerHTML = "";
+      data.steps.forEach(step => {
+        const li = document.createElement("li");
+        li.textContent = step;
+        stepsEl.appendChild(li);
       });
 
       const waBtn = document.getElementById("modalWhatsappBtn");
@@ -487,6 +644,5 @@
     });
   </script>
 </body>
-</html>
-
-   
+  </html>
+  
