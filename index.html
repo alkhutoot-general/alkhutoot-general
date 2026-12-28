@@ -604,16 +604,16 @@
   <script type="module">
   import { initializeApp } from "https://www.gstatic.com/firebasejs/11.1.0/firebase-app.js";
   import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.1.0/firebase-analytics.js";
-  import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/11.1.0/firebase-firestore.js";
+  import { getFirestore, collection, getDocs } from "https://www.gstatic.com/firebasejs/11.1.0/firebase-firestore.js";
 
   const firebaseConfig = {
-    apiKey: "AIzaSyCgavyemtG6QOvuPK04SiiEYED8q2FSRKI",
+    apiKey: "AIzaSyCgavyeXtG6O0vuPK4SiiEYED0q2FSRKI",
     authDomain: "alkhutoot-general.firebaseapp.com",
     projectId: "alkhutoot-general",
     storageBucket: "alkhutoot-general.firebasestorage.app",
-    messagingSenderId: "123103172146",
-    appId: "1:123103172146:web:04a7ce179d5218fc660e2b",
-    measurementId: "G-93P3W0GZPN"
+    messagingSenderId: "123108172146",
+    appId: "1:123108172146:web:04a2ce179d5218fc660e2b",
+    measurementId: "G-93P3W0GZGB"
   };
 
   const app = initializeApp(firebaseConfig);
@@ -621,21 +621,50 @@
   const db = getFirestore(app);
 
   async function syncServicesFromFirestore() {
-    if (typeof servicesData === "undefined") return;
-    for (const key of Object.keys(servicesData)) {
-      try {
-        const snap = await getDoc(doc(db, "services", key));
-        if (snap.exists()) {
-          servicesData[key] = { ...servicesData[key], ...snap.data() };
+    try {
+      const snapshot = await getDocs(collection(db, "services"));
+      const items = [];
+      snapshot.forEach((docSnap) => {
+        const data = docSnap.data() || {};
+        const title = data.title || data["عنوان"] || "";
+        const description = data.description || data["وصف"] || "";
+        if (title || description) {
+          items.push({ id: docSnap.id, title, description });
         }
-      } catch (err) {
-        console.warn("Firestore fallback:", key, err);
-      }
+      });
+
+      if (!items.length) return;
+
+      const container = document.getElementById("firestore-services") || (() => {
+        const sec = document.createElement("section");
+        sec.id = "firestore-services";
+        sec.style.cssText = "max-width:1100px;margin:24px auto;padding:16px;background:#fff;border-radius:12px;border:1px solid #e5e7eb;";
+        const heading = document.createElement("h2");
+        heading.textContent = "خدمات محدثة من قاعدة البيانات";
+        heading.style.cssText = "margin:0 0 12px;font-size:1.25rem;";
+        const grid = document.createElement("div");
+        grid.id = "firestore-services-grid";
+        grid.style.cssText = "display:grid;gap:12px;";
+        sec.append(heading, grid);
+        document.body.insertBefore(sec, document.querySelector("footer") || document.body.lastElementChild);
+        return sec;
+      })();
+
+      const grid = document.getElementById("firestore-services-grid");
+      grid.innerHTML = items.map((item) => `
+        <article style="padding:14px;border:1px solid #e5e7eb;border-radius:10px;">
+          <h3 style="margin:0 0 6px;font-size:1.05rem;">${item.title}</h3>
+          <p style="margin:0;color:#4b5563;">${item.description}</p>
+        </article>
+      `).join("");
+    } catch (err) {
+      console.warn("Firestore sync error:", err);
     }
   }
 
   syncServicesFromFirestore();
 </script>
+
 
 </body>
 </html>
