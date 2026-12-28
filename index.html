@@ -601,5 +601,41 @@
       }
     });
   </script>
+  <script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.1.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.1.0/firebase-analytics.js";
+  import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/11.1.0/firebase-firestore.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyCgavyemtG6QOvuPK04SiiEYED8q2FSRKI",
+    authDomain: "alkhutoot-general.firebaseapp.com",
+    projectId: "alkhutoot-general",
+    storageBucket: "alkhutoot-general.firebasestorage.app",
+    messagingSenderId: "123103172146",
+    appId: "1:123103172146:web:04a7ce179d5218fc660e2b",
+    measurementId: "G-93P3W0GZPN"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+  const db = getFirestore(app);
+
+  async function syncServicesFromFirestore() {
+    if (typeof servicesData === "undefined") return;
+    for (const key of Object.keys(servicesData)) {
+      try {
+        const snap = await getDoc(doc(db, "services", key));
+        if (snap.exists()) {
+          servicesData[key] = { ...servicesData[key], ...snap.data() };
+        }
+      } catch (err) {
+        console.warn("Firestore fallback:", key, err);
+      }
+    }
+  }
+
+  syncServicesFromFirestore();
+</script>
+
 </body>
 </html>
